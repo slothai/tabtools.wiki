@@ -21,7 +21,7 @@ curl https://circleci.com/api/v1.1/project/gh/slothai/tabtools/latest/artifacts 
 
 ##### Install: python package
 ```
-pip install tabtools
+python3 -m pip install --user tabtools
 ```
 
 ### Why?
