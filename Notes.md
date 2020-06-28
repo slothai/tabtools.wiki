@@ -13,4 +13,4 @@ Some scripts are written in python and some are written in bash, make sure
 Test python scripts in development:
 * The final version should be available via `pip install tabtools` (python3 -m pip install --user tabtools)
 * Install package locally to your .env: `pip install -e .` ([Development mode](https://packaging.python.org/guides/distributing-packages-using-setuptools/#working-in-development-mode))
-* Package project: `python setup.py sdist bdist_wheel` (see: [Packaging](https://packaging.python.org/guides/distributing-packages-using-setuptools/#packaging-your-project)
+* Package project: `python setup.py sdist bdist_wheel` (see: [Packaging](https://packaging.python.org/guides/distributing-packages-using-setuptools/#packaging-your-project))
