@@ -19,3 +19,4 @@ AWK:
 * String multiplication in awk: https://stackoverflow.com/questions/37295695/how-to-use-printf-to-print-a-character-multiple-times#answer-37297195
 * AWK format modifiers: https://www.gnu.org/software/gawk/manual/html_node/Format-Modifiers.html
 * AWK built-in variables: https://www.gnu.org/software/gawk/manual/html_node/User_002dmodified.html
+* stdout to multiple commands: https://unix.stackexchange.com/questions/28503/how-can-i-send-stdout-to-multiple-commands
