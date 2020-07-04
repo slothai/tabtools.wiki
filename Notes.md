@@ -14,3 +14,8 @@ Test python scripts in development:
 * The final version should be available via `pip install tabtools` (python3 -m pip install --user tabtools)
 * Install package locally to your .env: `pip install -e .` ([Development mode](https://packaging.python.org/guides/distributing-packages-using-setuptools/#working-in-development-mode))
 * Package project: `python setup.py sdist bdist_wheel` (see: [Packaging](https://packaging.python.org/guides/distributing-packages-using-setuptools/#packaging-your-project))
+
+AWK:
+* String multiplication in awk: https://stackoverflow.com/questions/37295695/how-to-use-printf-to-print-a-character-multiple-times#answer-37297195
+* AWK format modifiers: https://www.gnu.org/software/gawk/manual/html_node/Format-Modifiers.html
+* AWK built-in variables: https://www.gnu.org/software/gawk/manual/html_node/User_002dmodified.html
